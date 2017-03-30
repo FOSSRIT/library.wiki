@@ -52,7 +52,7 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 
 {|
 |- style="color: white; background-color: #3074c2; font-weight: bold" 
-| '''Real name''' || '''Email''' || '''IRC nick''' || '''RIT computer account''' || '''Cloak choice'''
+| '''Real name''' || '''Email''' || '''NickServ account''' || '''RIT computer account''' || '''Cloak choice'''
 |-
 | || || || ||
 |-
@@ -65,10 +65,11 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 
 {|
 |- style="font-weight: bold" 
-| '''Real name''' || '''Email''' || '''IRC nick''' || '''RIT computer account''' || '''Cloak choice'''
+| '''Real name''' || '''Email''' || '''NickServ account''' || '''RIT computer account''' || '''Cloak choice'''
 |-
 | John Doe || example@rit.edu || johnd || jxd1234 || @rit/foss/student/johnd
 |-
 | Justin W. Flory || jflory7@gmail.com || jwf || jwf9260 || @rit/foss/fedora/captain/jflory7
 |-
+| Chris Bitler || crb2547@rit.edu || VoidWhisperer || crb2547 || @rit/foss/student
 |}
