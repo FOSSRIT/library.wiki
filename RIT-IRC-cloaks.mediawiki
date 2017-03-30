@@ -1,0 +1,74 @@
+This is the list of contributors who have either gained or requested [https://www.rit.edu/ Rochester Institute of Technology] IRC cloaks for the [https://freenode.net/ freenode] network.
+
+In order to receive a cloak, you must have completed the following steps:
+
+* Registered your nick with NickServ
+* Set an email address with NickServ
+* Created an alternate nick and linked it to primary nick with NickServ
+
+If you need instructions for using NickServ, try "<code>/msg NickServ HELP</code>" from your IRC client after you have connected to freenode. If you have not done these things, freenode will not allow us to create your cloak. If you don't know how to do these things, follow the instructions [https://freenode.net/kb/answer/registration on freenode's website].
+
+
+== Available cloaks ==
+
+Currently, the following IRC cloaks are available.
+
+==== General ====
+
+* <code>@rit/student/<your IRC nick></code>
+* <code>@rit/professor/<your IRC nick></code>
+* <code>@rit/faculty/<your IRC nick></code>
+* <code>@rit/alumnus/<your IRC nick></code>
+* <code>@rit/alumnae/<your IRC nick></code>
+
+==== RIT FOSS ====
+
+Cloaks for the [http://foss.rit.edu RIT FOSS community].
+
+* <code>@rit/foss/student/<your IRC nick></code>
+* <code>@rit/foss/captain/<your IRC nick></code>
+* <code>@rit/foss/faculty/<your IRC nick></code>
+* <code>@rit/foss/alumnus/<your IRC nick></code>
+* <code>@rit/foss/alumnae/<your IRC nick></code>
+
+==== RITlug ====
+
+Cloaks for the [http://ritlug.com  RIT Linux Users Group].
+
+* <code>@rit/ritlug/member/<your IRC nick></code>
+* <code>@rit/ritlug/alumnus/<your IRC nick></code>
+* <code>@rit/ritlug/alumnae/<your IRC nick></code>
+
+
+== Notes about cloaks ==
+
+It's also possible to add a Linux distribution or another open source project community to the cloak, before the last identifier, e.g. @rit/ritlug/fedora/member or @rit/foss/musicbrainz/member.
+
+
+Note that freenode does not support the use of underscores "_" in cloaks. Other non-alphanumeric characters may also not be supported and will be omitted from the cloak. And please be mindful for accounts with the character "|". You should look at the source because the formatted page does not show "|". If you add your entry yourself to this page, please be patient until the next round of cloak creations.  This is a manual process.
+
+
+== Granted cloaks ==
+
+{|
+|- style="color: white; background-color: #3074c2; font-weight: bold" 
+| '''Real name''' || '''Email''' || '''IRC nick''' || '''RIT computer account''' || '''Cloak choice'''
+|-
+| || || || ||
+|-
+|}
+
+
+== Requested cloaks ==
+
+''Please do not delete the example line. Please do not replace the table description line with your cloak request.''
+
+{|
+|- style="font-weight: bold" 
+| '''Real name''' || '''Email''' || '''IRC nick''' || '''RIT computer account''' || '''Cloak choice'''
+|-
+| John Doe || example@rit.edu || johnd || jxd1234 || @rit/foss/student/johnd
+|-
+| Justin W. Flory || jflory7@gmail.com || jwf || jwf9260 || @rit/foss/fedora/captain/jflory7
+|-
+|}
