@@ -71,5 +71,5 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 |-
 | Justin W. Flory || jflory7@gmail.com || jwf || jwf9260 || @rit/foss/fedora/captain/jflory7
 |-
-| Chris Bitler || crb2547@rit.edu || VoidWhisperer || crb2547 || @rit/foss/student
+| Chris Bitler || crb2547@rit.edu || VoidWhisperer || crb2547 || @rit/foss/student/voidwhisperer
 |}
