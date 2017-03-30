@@ -76,4 +76,6 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 | Adam Hayes || abraunhayes@gmail.com || moondoggy || N/A || @rit/alumnus/moondoggy
 |-
 | Jennifer Herting || jen@herting.cc || qwertos || N/A || @rit/alumna/qwertos
+|-
+| Mike Nolan || me@michael-nolan.com || Nolski || N/A || @rit/alumnus/nolski
 |}
