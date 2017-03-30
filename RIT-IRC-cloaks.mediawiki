@@ -73,5 +73,5 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 |-
 | Chris Bitler || crb2547@rit.edu || VoidWhisperer || crb2547 || @rit/foss/student/voidwhisperer
 |-
-| Adam Hayes || abraunhayes@gmail.com || moondoggy || N/A || @rit/alumnae
+| Adam Hayes || abraunhayes@gmail.com || moondoggy || N/A || @rit/alumnae/moondoggy
 |}
