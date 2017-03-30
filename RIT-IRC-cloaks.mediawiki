@@ -20,6 +20,7 @@ Currently, the following IRC cloaks are available.
 * <code>@rit/faculty/<your IRC nick></code>
 * <code>@rit/alumnus/<your IRC nick></code>
 * <code>@rit/alumna/<your IRC nick></code>
+* <code>@rit/alum/<your IRC nick></code>
 
 ==== RIT FOSS ====
 
@@ -30,6 +31,7 @@ Cloaks for the [http://foss.rit.edu RIT FOSS community].
 * <code>@rit/foss/faculty/<your IRC nick></code>
 * <code>@rit/foss/alumnus/<your IRC nick></code>
 * <code>@rit/foss/alumna/<your IRC nick></code>
+* <code>@rit/foss/alum/<your IRC nick></code>
 
 ==== RITlug ====
 
@@ -38,6 +40,7 @@ Cloaks for the [http://ritlug.com  RIT Linux Users Group].
 * <code>@rit/ritlug/member/<your IRC nick></code>
 * <code>@rit/ritlug/alumnus/<your IRC nick></code>
 * <code>@rit/ritlug/alumna/<your IRC nick></code>
+* <code>@rit/ritlug/alum/<your IRC nick></code>
 
 
 == Notes about cloaks ==
@@ -73,11 +76,11 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 |-
 | Chris Bitler || crb2547@rit.edu || VoidWhisperer || crb2547 || @rit/foss/student/voidwhisperer
 |-
-| Adam Hayes || abraunhayes@gmail.com || moondoggy || N/A || @rit/alumnus/moondoggy
+| Adam Hayes || abraunhayes@gmail.com || moondoggy || N/A || @rit/alum/moondoggy
 |-
 | Jennifer Herting || jen@herting.cc || qwertos || N/A || @rit/alumna/qwertos
 |-
 | Mike Nolan || me@michael-nolan.com || Nolski || N/A || @rit/foss/alumnus/nolski
 |-
-| Nate Levesque || ngl3477@rit.edu || thenaterhood || ngl3477 || @rit/alumnus/thenaterhood
+| Nate Levesque || ngl3477@rit.edu || thenaterhood || ngl3477 || @rit/alum/thenaterhood
 |}
