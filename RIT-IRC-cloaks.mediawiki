@@ -88,5 +88,5 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 |-
 | Matt Soucy || msoucy@csh.rit.edu || msoucy || mas5997 || @rit/foss/alumnus/msoucy
 |-
-| Wilfried Hounyo || whounyo@gmail.com || wilfriedE || weh7221 || @rit/student/wilfriede
+| Wilfried Hounyo || <redacted> || wilfriedE || weh7221 || @rit/student/wilfriede
 |}
