@@ -83,4 +83,6 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 | Mike Nolan || me@michael-nolan.com || Nolski || N/A || @rit/foss/alumnus/nolski
 |-
 | Nate Levesque || ngl3477@rit.edu || thenaterhood || ngl3477 || @rit/alum/thenaterhood
+|-
+| Aidan Kahrs || axk4545@rit.edu || axk4545 || axk4545 || @rit/ritlug/member/tigeros/axk4545
 |}
