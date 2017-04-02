@@ -87,4 +87,6 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 | Aidan Kahrs || abkahrs@gmail.com || axk4545 || axk4545 || @rit/ritlug/member/tigeros/axk4545
 |-
 | Matt Soucy || msoucy@csh.rit.edu || msoucy || mas5997 || @rit/foss/alumnus/msoucy
+|-
+| Wilfried Hounyo || whounyo@gmail.com || wilfriedE || weh7221 || @rit/student/wilfriede
 |}
