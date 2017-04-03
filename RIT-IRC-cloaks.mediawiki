@@ -76,11 +76,11 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 |-
 | Chris Bitler || crb2547@rit.edu || VoidWhisperer || crb2547 || @rit/foss/student/voidwhisperer
 |-
-| Adam Hayes || abraunhayes@gmail.com || moondoggy || N/A || @rit/alum/moondoggy
+| Adam Hayes || abraunhayes@gmail.com || moondoggy || abhsps || @rit/alum/moondoggy
 |-
 | Jennifer Herting || jen@herting.cc || qwertos || N/A || @rit/alumna/qwertos
 |-
-| Mike Nolan || me@michael-nolan.com || Nolski || N/A || @rit/foss/alumnus/nolski
+| Mike Nolan || me@michael-nolan.com || Nolski || mpn3712 || @rit/foss/alumnus/nolski
 |-
 | Nate Levesque || ngl3477@rit.edu || thenaterhood || ngl3477 || @rit/alum/thenaterhood
 |-
@@ -88,7 +88,7 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 |-
 | Matt Soucy || msoucy@csh.rit.edu || msoucy || mas5997 || @rit/foss/alumnus/msoucy
 |-
-| Wilfried Hounyo || <redacted> || wilfriedE || weh7221 || @rit/student/wilfriede
+| Wilfried Hounyo || whounyo@gmail.com || wilfriedE || weh7221 || @rit/student/wilfriede
 |-
 | Brendan McGeever || btm4810@rit.edu || sacratoy || btm4810 || @rit/foss/student/sacratoy
 |}
