@@ -88,4 +88,6 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 | Wilfried Hounyo || whounyo@gmail.com || wilfriedE || weh7221 || @rit/student/wilfriede
 |-
 | Brendan McGeever || btm4810@rit.edu || sacratoy || btm4810 || @rit/foss/student/sacratoy
+|-
+| Kevin M. Granger || freenode@kevinmgranger.me || KevinMGranger || kmg2728 || @rit/foss/alum/kevinmgranger
 |}
