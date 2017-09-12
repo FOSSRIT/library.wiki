@@ -48,17 +48,6 @@ Cloaks for the [http://ritlug.com  RIT Linux Users Group].
 Note that freenode does not support the use of underscores "_" in cloaks. Other non-alphanumeric characters may also not be supported and will be omitted from the cloak. And please be mindful for accounts with the character "|". You should look at the source because the formatted page does not show "|". If you add your entry yourself to this page, please be patient until the next round of cloak creations.  This is a manual process.
 
 
-== Granted cloaks ==
-
-{|
-|- style="color: white; background-color: #3074c2; font-weight: bold" 
-| '''Real name''' || '''Email''' || '''NickServ account''' || '''RIT computer account''' || '''Cloak choice'''
-|-
-| || || || ||
-|-
-|}
-
-
 == Requested cloaks ==
 
 ''Please do not delete the example line. Please do not replace the table description line with your cloak request.''
@@ -68,6 +57,14 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 | '''Real name''' || '''Email''' || '''NickServ account''' || '''RIT computer account''' || '''Cloak choice'''
 |-
 | John Doe || example@rit.edu || johnd || jxd1234 || @rit/foss/student/johnd
+|}
+
+
+== Granted cloaks ==
+
+{|
+|- style="color: white; background-color: #3074c2; font-weight: bold" 
+| '''Real name''' || '''Email''' || '''NickServ account''' || '''RIT computer account''' || '''Cloak choice'''
 |-
 | Justin W. Flory || jflory7@gmail.com || jflory7 || jwf9260 || @rit/foss/captain/jflory7
 |-
