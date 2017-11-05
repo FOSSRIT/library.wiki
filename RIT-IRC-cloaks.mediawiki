@@ -50,6 +50,8 @@ Note that freenode does not support the use of underscores "_" in cloaks. Other 
 
 == Requested cloaks ==
 
+Want a cloak? Add your information to the table below and ping Justin (`jwf`) on #rit-foss to let him know that you added a cloak request. Once your information is added to the table, Justin submits the list of requested cloaks to the Freenode team once a month.
+
 ''Please do not delete the example line. Please do not replace the table description line with your cloak request.''
 
 {|
