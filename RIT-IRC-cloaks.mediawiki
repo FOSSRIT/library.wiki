@@ -89,4 +89,6 @@ Want a cloak? Add your information to the table below and ping Justin (`jwf`) on
 | Brendan McGeever || btm4810@rit.edu || sacratoy || btm4810 || @rit/foss/student/sacratoy
 |-
 | Kevin M. Granger || freenode@kevinmgranger.me || KevinMGranger || kmg2728 || @rit/foss/alum/kevinmgranger
+|-
+| Christian Martin || ctm2142@rit.edu || ctmartin || ctm2142 || @rit/foss/student/ctmartin
 |}
