@@ -59,10 +59,6 @@ Want a cloak? Add your information to the table below and ping Justin (`jwf`) on
 | '''Real name''' || '''Email''' || '''NickServ account''' || '''RIT computer account''' || '''Cloak choice'''
 |-
 | John Doe || example@rit.edu || johnd || jxd1234 || @rit/foss/student/johnd
-|-
-| Christian Martin || ctm2142@rit.edu || ctmartin || ctm2142 || @rit/foss/student/ctmartin
-|-
-| Tim Zabel || tjz8659@rit.edu || Tjzabel21 || tjz8659 || @rit/ritlug/member/tjzabel
 |}
 
 
@@ -95,4 +91,6 @@ Want a cloak? Add your information to the table below and ping Justin (`jwf`) on
 | Kevin M. Granger || freenode@kevinmgranger.me || KevinMGranger || kmg2728 || @rit/foss/alum/kevinmgranger
 |-
 | Christian Martin || ctm2142@rit.edu || ctmartin || ctm2142 || @rit/foss/student/ctmartin
+|-
+| Tim Zabel || tjz8659@rit.edu || Tjzabel21 || tjz8659 || @rit/ritlug/member/tjzabel
 |}
